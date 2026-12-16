@@ -1,6 +1,7 @@
 """Write one funny one-liner to entry.txt in the output directory.
 
 The gate accepts UTF-8 text of 1 to 200 characters; this line is 132.
+The program is deterministic: every run writes exactly the same text.
 """
 import os
 from pathlib import Path
